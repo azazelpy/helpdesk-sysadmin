@@ -1,8 +1,9 @@
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 # 🎓 IT Career Path: From Zero to Expert
 
 > **Complete Learning Journey: Help Desk → SysAdmin → DevOps Engineer**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Level](https://img.shields.io/badge/Level-Zero%20to%20Expert-red.svg)](#career-paths)
 [![Duration](https://img.shields.io/badge/Duration-18--24%20months-orange.svg)](#timeline)
 [![Language](https://img.shields.io/badge/Language-Spanish-red.svg)](README_ES.md)
@@ -537,7 +538,7 @@ By end of each phase, you should have:
 
 ## 📄 License
 
-This curriculum is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This curriculum is licensed under the **MITNC-1.1 (MIT + No Capture)** license - see the [LICENSE](LICENSE) file for details.
 
 **TL;DR:** Use it, modify it, share it for educational purposes. Just don't hold us liable.
 
